@@ -14,6 +14,7 @@ Welcome to the ksb0511_Android wiki!
 
 
 <h2>- branch 파서 git에 올리기</h2>
+
 1. master를 checkout한 상태에서 맨 하단부에 있는 Git:master를 누르고 +New Branch를 클릭.
 2. Branch 이름을 생성한다.
 3. Branch에서 작업을 하고 git에 올릴 때에는 일단 자신의 remote branch에 commit -> push를 한다.
